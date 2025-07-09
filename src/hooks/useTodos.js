@@ -1,13 +1,29 @@
-import { useState, useRef } from "react";
+// hooks/useTodos.js
+
+import { useState, useRef, useEffect } from "react";
+import { getStorage, setStorage } from "../utils/storage";
+
+const TODOS_STORAGE_KEY = "todos";
 
 export function useTodos() {
-  const [todos, setTodos] = useState([
-    { id: 1, text: "공부하기", checked: false },
-    { id: 2, text: "코딩하기", checked: false },
-    { id: 3, text: "운동하기", checked: false },
-  ]);
+  const [todos, setTodos] = useState(() => {
+    const storedTodos = getStorage(TODOS_STORAGE_KEY);
+    return (
+      storedTodos || [
+        { id: 1, text: "공부하기", checked: false },
+        { id: 2, text: "코딩하기", checked: false },
+        { id: 3, text: "운동하기", checked: false },
+      ]
+    );
+  });
 
-  const lastId = useRef(4);
+  const lastId = useRef(
+    todos.length > 0 ? Math.max(...todos.map((t) => t.id)) + 1 : 1
+  );
+
+  useEffect(() => {
+    setStorage(TODOS_STORAGE_KEY, todos);
+  }, [todos]);
 
   const addTodo = (text) => {
     const todo = { id: lastId.current, text, checked: false };
