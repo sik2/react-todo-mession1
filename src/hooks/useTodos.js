@@ -14,9 +14,24 @@ export function useTodos() {
     setTodos([todo, ...todos]);
   };
 
+  const removeTodo = (selectedId) => {
+    const filterTodos = todos.filter((todo) => todo.id != selectedId);
+    setTodos(filterTodos);
+  };
+
+  const toggleTodo = (selectedId) => {
+    const updateTodos = todos.map((todo) =>
+      todo.id == selectedId ? { ...todo, checked: !todo.checked } : todo
+    );
+    setTodos(updateTodos);
+  };
+
   return {
     todos,
     setTodos,
-    addTodo, //반환해야 다른 컴포넌트에서 사용 가능
+    addTodo,
+    removeTodo,
+    toggleTodo,
+    //반환해야 다른 컴포넌트에서 사용 가능
   };
 }
