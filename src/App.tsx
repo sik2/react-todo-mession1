@@ -1,5 +1,16 @@
+import TodoContextProvider from './components/Context/TodoContextProvider';
+import TodoInput from './components/Todo/TodoInput';
+import TodoList from './components/Todo/TodoList';
+
 function App() {
-  return <h1 className="text-3xl font-bold underline">Hello world!</h1>;
+  return (
+    <>
+      <TodoContextProvider>
+        <TodoInput />
+        <TodoList />
+      </TodoContextProvider>
+    </>
+  );
 }
 
 export default App;
