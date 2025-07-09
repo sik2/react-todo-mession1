@@ -1,8 +1,7 @@
 import TodoItem from "./TodoItem.jsx";
 
-function TodoList({ todos, removeTodo, toggleTodo }) {
+function TodoList({ todos, removeTodo, toggleTodo, openDeleteDialog }) {
   return (
-    // 목록 상단에 여백 추가
     <ul className="mt-4">
       {todos.map((todo) => (
         <TodoItem
@@ -10,6 +9,7 @@ function TodoList({ todos, removeTodo, toggleTodo }) {
           todo={todo}
           removeTodo={removeTodo}
           toggleTodo={toggleTodo}
+          openDeleteDialog={openDeleteDialog}
         />
       ))}
     </ul>
