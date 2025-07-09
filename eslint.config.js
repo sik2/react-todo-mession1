@@ -26,7 +26,12 @@ export default tseslint.config([
       prettier: pluginPretter,
     },
     rules: {
-      'prettier/prettier': 'error',
+      'prettier/prettier': [
+        'error',
+        {
+          endOfLine: 'auto',
+        },
+      ],
     },
   },
 ]);
