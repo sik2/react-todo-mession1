@@ -3,13 +3,15 @@ function TodoList({ todos, removeTodo, toggleTodo }) {
     <ul>
       {todos.map((todo) => (
         <li key={todo.id}>
-          <input
-            type="checkbox"
-            onChange={() => {
-              toggleTodo(todo.id);
-            }}
-          />
-          / {todo.id} / {todo.checked ? "완료" : "진행중"} / {todo.text}
+          <label>
+            <input
+              type="checkbox"
+              onChange={() => {
+                toggleTodo(todo.id);
+              }}
+            />
+            / {todo.id} / {todo.checked ? "완료" : "진행중"} / {todo.text}
+          </label>
           <button onClick={() => removeTodo(todo.id)}> X </button>
         </li>
       ))}

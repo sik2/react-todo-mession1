@@ -1,6 +1,6 @@
 import { useState, useRef } from "react";
 
-function useTodos() {
+export function useTodos() {
   const [todos, setTodos] = useState([
     { id: 1, text: "공부하기", checked: false },
     { id: 2, text: "코딩하기", checked: false },
@@ -33,5 +33,3 @@ function useTodos() {
 
   return { todos, addTodo, removeTodo, toggleTodo };
 }
-
-export default useTodos;
