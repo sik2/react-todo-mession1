@@ -2,7 +2,8 @@ import TodoItem from "./TodoItem.jsx";
 
 function TodoList({ todos, removeTodo, toggleTodo }) {
   return (
-    <ul>
+    // 목록 상단에 여백 추가
+    <ul className="mt-4">
       {todos.map((todo) => (
         <TodoItem
           key={todo.id}
