@@ -22,22 +22,22 @@
 
 ### CSS 적용
 
-- [ ] 완료 체크 시 스타일 변화 적용
-- [ ] 그 외 CSS UI 이미지 참고하여 반영
+- [x] 완료 체크 시 스타일 변화 적용
+- [x] 그 외 CSS UI 이미지 참고하여 반영
 
 ### 함수 및 Hook
 
 - [x] useTodos()
   - todo 상태 관리 및 추가/삭제 로직 포함 커스텀 훅
-- [x] createTodo(value)
-  - 새로운 todo 객체 생성 ({ id, value })
-- [x] addTodo(value)
+- [x] createTodo
+  - 새로운 todo 객체 생성
+- [x] addTodo
   - 리스트에 todo 추가
 - [x] removeTodo(id)
   - 특정 id를 가진 todo 삭제
-- [x] getStorage(key)
+- [x] getStorage
   - localStorage에서 데이터 불러오기
-- [x] setStorage(key, data)
+- [x] setStorage
   - localStorage에 데이터 저장
 
 ### 데이터 구조
