@@ -45,12 +45,20 @@ export function useTodos() {
     setTodos(updateTodos);
   };
 
+  // const updateTodo = (selectedId, newText) => {
+  //   const modifyTodos = todos.map((todo) =>
+  //     todo.id == selectedId ? { ...todo, text: newText } : todo
+  //   );
+  //   setTodos(updatedTodos);
+  // };
+
   return {
     todos,
     setTodos,
     addTodo,
     removeTodo,
     toggleTodo,
+    //updateTodo,
     //반환해야 다른 컴포넌트에서 사용 가능
   };
 }
