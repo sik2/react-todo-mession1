@@ -22,10 +22,15 @@ export default function useTodo() {
     setInputValue("");
   };
 
+  const onDelete = (id) => {
+    setToDos((currentTodos) => currentTodos.filter((todo) => todo.id !== id));
+  };
+
   return {
     inputValue,
     toDos,
     onChange,
     onSubmit,
+    onDelete,
   };
 }
