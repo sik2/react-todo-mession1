@@ -2,7 +2,7 @@ import TodoItem from "./TodoItem";
 
 export default function TodoList({ toDos, onDelete, onToggle }) {
   return (
-    <ul>
+    <ul className="todo-list">
       {toDos.map((item) => {
         // console.log(item);
         return (
