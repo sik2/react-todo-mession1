@@ -1,8 +1,18 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 
 export default function useTodo() {
   const [inputValue, setInputValue] = useState("");
-  const [toDos, setToDos] = useState([]);
+  const [toDos, setToDos] = useState(() => {
+    const savedTodos = localStorage.getItem("todos");
+    if (!savedTodos) return [];
+
+    try {
+      return JSON.parse(savedTodos);
+    } catch (error) {
+      console.error("localStorage 파싱 실패:", error);
+      return [];
+    }
+  });
 
   const onChange = (e) => {
     setInputValue(e.target.value);
@@ -33,6 +43,10 @@ export default function useTodo() {
       ),
     );
   };
+
+  useEffect(() => {
+    localStorage.setItem("todos", JSON.stringify(toDos));
+  }, [toDos]);
   return {
     inputValue,
     toDos,
