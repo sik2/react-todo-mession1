@@ -26,11 +26,19 @@ export default function useTodo() {
     setToDos((currentTodos) => currentTodos.filter((todo) => todo.id !== id));
   };
 
+  const onToggle = (id) => {
+    setToDos((currentTodos) =>
+      currentTodos.map((todo) =>
+        todo.id === id ? { ...todo, done: !todo.done } : todo,
+      ),
+    );
+  };
   return {
     inputValue,
     toDos,
     onChange,
     onSubmit,
     onDelete,
+    onToggle,
   };
 }

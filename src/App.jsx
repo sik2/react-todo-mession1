@@ -3,7 +3,8 @@ import TodoList from "./components/TodoList";
 import useTodo from "./hooks/useTodo";
 
 function App() {
-  const { inputValue, toDos, onChange, onSubmit, onDelete } = useTodo();
+  const { inputValue, toDos, onChange, onSubmit, onDelete, onToggle } =
+    useTodo();
   return (
     <>
       <h1>Todo List</h1>
@@ -13,7 +14,7 @@ function App() {
         onSubmit={onSubmit}
       />
       <hr />
-      <TodoList toDos={toDos} onDelete={onDelete} />
+      <TodoList toDos={toDos} onDelete={onDelete} onToggle={onToggle} />
     </>
   );
 }

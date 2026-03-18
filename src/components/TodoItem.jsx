@@ -1,8 +1,21 @@
-function TodoItem({ item, onDelete }) {
+function TodoItem({ item, onDelete, onToggle }) {
   return (
     <>
       <li key={item.id}>
-        {item.content} <button onClick={() => onDelete(item.id)}>X</button>
+        <input
+          type="checkbox"
+          checked={item.done}
+          onChange={() => onToggle(item.id)}
+        />
+        <span
+          style={{
+            color: item.done ? "#b7b7b7" : "black",
+            // textDecoration: item.done ? "line-through" : "none",
+          }}
+        >
+          {item.content}
+        </span>
+        <button onClick={() => onDelete(item.id)}>X</button>
       </li>
     </>
   );

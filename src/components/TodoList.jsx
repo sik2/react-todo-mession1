@@ -1,11 +1,18 @@
 import TodoItem from "./TodoItem";
 
-export default function TodoList({ toDos, onDelete }) {
+export default function TodoList({ toDos, onDelete, onToggle }) {
   return (
     <ul>
       {toDos.map((item) => {
         // console.log(item);
-        return <TodoItem key={item.id} item={item} onDelete={onDelete} />;
+        return (
+          <TodoItem
+            key={item.id}
+            item={item}
+            onDelete={onDelete}
+            onToggle={onToggle}
+          />
+        );
       })}
     </ul>
   );
