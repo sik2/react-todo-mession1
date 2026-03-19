@@ -1,16 +1,86 @@
-# React + Vite
+# React Todo API
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+<p align="center">
+  <strong>DummyJSON 기반</strong> 리액트 CRUD Todo 앱
+</p>
 
-Currently, two official plugins are available:
+## 소개
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+React + Vite 기반의 간단한 Todo 앱으로, 다음 기능을 연습할 수 있습니다.
 
-## React Compiler
+- 할 일 목록 읽기 (GET)
+- 할 일 등록 (POST)
+- 할 일 삭제 (DELETE)
+- 완료 상태 토글 (PUT)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 적용 기술
 
-## Expanding the ESLint configuration
+- React (Functional component, Hooks: useState, useEffect)
+- Vite
+- Fetch API
+- 기본 CSS 스타일링 (src/App.css)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 실행 환경
+
+### 1) 사전 준비
+
+- Node.js (v16 이상 권장)
+- npm 또는 yarn
+
+### 2) 설치
+
+```bash
+git clone https://github.com/Sinou3936/React_TODO_API.git
+cd React_Study_api
+npm install
+```
+
+### 3) 실행
+
+```bash
+npm run dev
+```
+
+- 브라우저에서 `http://localhost:5173` 접속
+
+## 프로젝트 구조
+
+```
+src/
+  App.jsx
+  App.css
+  components/
+    TodoForm.jsx
+    TodoList.jsx
+    TodoItem.jsx
+```
+
+## 사용 방법
+
+1. 입력창에 할 일을 입력하고 `등록` 버튼 클릭
+2. 등록된 항목은 리스트로 표시
+3. 체크박스를 클릭하면 완료/미완료 상태 변경
+4. 삭제 버튼으로 항목 제거
+
+## 스크린샷
+
+아래 이미지를 저장한 뒤 리포지토리 루트 또는 이미지 디렉토리에 둡니다.
+
+```md
+![React Todo API](./images/todo-screenshot.png)
+```
+
+> 또는 GitHub에 이미지를 업로드한 뒤 URL로 사용합니다.
+>
+> `![React Todo API](https://user-images.githubusercontent.com/your-id/todo-screenshot.png)`
+
+## 개선 아이디어
+
+- API 응답 실패 시 사용자 토스트 메시지 표시
+- 로컬 스토리지 또는 서버 동기화 기능 추가
+- 상세 편집 모드, 우선순위/카테고리 추가
+- React Router 기반 다중 페이지 변환
+
+## 라이선스
+
+MIT
