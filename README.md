@@ -66,9 +66,8 @@ src/
 
 아래 이미지를 저장한 뒤 리포지토리 루트 또는 이미지 디렉토리에 둡니다.
 
-```md
-![React Todo API](./images/todo-screenshot.png)
-```
+
+<img width="534" height="736" alt="todo-screenshot" src="https://github.com/user-attachments/assets/d523e736-cf0e-4c47-868c-b4c5dc14b04f" />
 
 > 또는 GitHub에 이미지를 업로드한 뒤 URL로 사용합니다.
 >
