@@ -1,0 +1,7 @@
+@import 'tailwindcss';
+
+#root {
+    min-height: 100vh;
+    background-color: #eff6ff;
+    padding: 50px;
+}
