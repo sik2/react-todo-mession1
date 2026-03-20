@@ -1,16 +1,52 @@
-# React + Vite
+# 📝 React Todo List
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+React를 활용하여 구현한 Todo List 애플리케이션입니다.  
+할 일 추가, 삭제, 완료 상태 관리와 함께 localStorage를 이용해 데이터를 유지하도록 구현했습니다.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🚀 주요 기능
 
-## React Compiler
+- 할 일 추가
+- 할 일 삭제
+- 완료 상태 토글 (checkbox)
+- localStorage를 활용한 데이터 유지
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 🛠️ 기술 스택
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- **Frontend**: React (Vite)
+- **State Management**: Custom Hook (`useTodo`)
+- **Styling**: CSS
+- **Data Persistence**: localStorage
+
+---
+
+## 📁 프로젝트 구조
+
+```bash
+.
+├── App.jsx
+├── assets
+├── components
+│   ├── TodoForm.jsx
+│   ├── TodoItem.jsx
+│   └── TodoList.jsx
+├── dto
+├── hooks
+│   └── useTodo.js
+├── index.css
+└── main.jsx
+```
+
+## ⚙️ 실행 방법
+
+```bash
+npm install
+npm run dev
+```
+
+## 📷 화면
+
+![Todo App Screenshot](./src/assets/images/screenshot.png)
